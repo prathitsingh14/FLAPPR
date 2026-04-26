@@ -30,25 +30,6 @@ Pipes speed up as your score climbs. The game will tell you it's a skill issue. 
 
 Open `index.html` in any modern browser. That's it.
 
-Or hit the live demo → [your-link-here.netlify.app](https://your-link-here.netlify.app)
-
-## Deploy in 30 seconds
-
-1. Download `index.html`
-2. Go to [netlify.com/drop](https://netlify.com/drop)
-3. Drag the file onto the page
-4. Share the link
-
-Also works on GitHub Pages, Vercel, Cloudflare Pages — any static host.
-
-## Controls
-
-| Action | Input |
-|--------|-------|
-| Flap | `Space` / Click / Tap |
-
-## Built with
-
 Vanilla JS canvas API · Orbitron + Space Mono fonts · Pure CSS animations · Sheer spite
 
 ---
